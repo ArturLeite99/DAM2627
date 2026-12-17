@@ -8,6 +8,7 @@ import EditProduct from "./pages/edit-products";
 import Clients from "./pages/clients";
 import NewClient from "./pages/new-client";
 import EditClient from "./pages/edit-clients";
+import NotFound from "./pages/not-found";
 
 export default function App() {
   return <>
@@ -21,6 +22,7 @@ export default function App() {
       <Route path="/clients" element={<Clients />} />
       <Route path="/clients/new" element={<NewClient />} />
       <Route path="/clients/edit/:id" element={<EditClient />} />
+      <Route path="*" element={<NotFound />} />
     </Routes>
   </>;
 }
