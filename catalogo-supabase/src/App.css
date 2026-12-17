@@ -1,0 +1,141 @@
+
+/* Estilo geral */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #273041;
+  color: #333;
+}
+
+/* Área principal */
+main {
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 30px;
+  background-color: #677082;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* Título */
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #b8c3d2;
+}
+
+/* Formulários */
+form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+/* Campos de texto */
+input {
+  padding: 11px;
+  border: 1px solid #b8c3d2;
+  border-radius: 6px;
+  font-size: 15px;
+  outline: none;
+  flex: 1;
+  min-width: 0;
+}
+
+input:focus {
+  border-color: #3498db;
+}
+
+/* Pesquisa */
+input[placeholder="Pesquisar produtos..."] {
+  width: 100%;
+  margin-bottom: 15px;
+}
+
+/* Total de produtos */
+p {
+  margin-bottom: 15px;
+  color: #b8c3d2;
+}
+
+/* Lista de produtos */
+ul {
+  list-style: none;
+}
+
+li {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 15px;
+  margin-bottom: 12px;
+  background-color: #f8f9fa;
+  border: 1px solid #e2e5e9;
+  border-radius: 8px;
+}
+
+/* Nome e preço do produto */
+li {
+  font-weight: 500;
+}
+
+/* Botões */
+button {
+  padding: 9px 13px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background-color: #adabae;
+  color: rgb(0, 0, 0);
+  font-size: 13px;
+  transition: 0.2s;
+}
+
+button:hover {
+  opacity: 0.8;
+  transform: translateY(-2px);
+}
+
+/* Botão adicionar */
+form button {
+  background-color: #897896;
+}
+
+/* Botão eliminar */
+li > button:nth-of-type(3) {
+  background-color: #e74c3c;
+}
+
+/* Formulário de edição */
+li form {
+  width: 100%;
+  padding-top: 12px;
+  border-top: 1px solid #9c0a0a;
+  margin-top: 8px;
+}
+
+/* Telemóveis */
+@media (max-width: 600px) {
+  main {
+    margin: 15px;
+    padding: 18px;
+  }
+
+  form {
+    flex-direction: column;
+  }
+
+  li {
+    align-items: stretch;
+  }
+
+  li button {
+    flex: 1;
+  }
+}
